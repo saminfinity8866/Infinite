@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>INFINITE</title>
+<meta name="claude:search" content="Persian-language personal growth app with three sections: I am infinite, You are infinite, We are infinite. Track daily habits, to-do tasks, goals, and an end-of-day reflection. Dark galactic purple design with a progress ring, similar to a habit tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0820">
+<meta name="description" content="INFINITE - اپ رشد فردی با الهام از مولانا، عطار و خیام">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#0f0b24;--card:#1a1540;--tx:#eee9fb;--mut:#9a93c4;--gold:#e6c36a;--a:#b9a7ff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8;max-width:560px;margin-inline:auto;padding:0 14px 90px;min-height:100vh;
+background:radial-gradient(1.5px 1.5px at 20% 12%,#fff8,transparent),radial-gradient(1px 1px at 70% 8%,#fff7,transparent),radial-gradient(1.5px 1.5px at 88% 30%,#e6c36a99,transparent),radial-gradient(1px 1px at 8% 45%,#fff6,transparent),linear-gradient(#0f0b24,#1d1650 60%,#0f0b24);background-attachment:fixed}
+h1{font-size:15px;letter-spacing:6px;text-align:center;margin:14px 0 0;color:var(--gold);font-weight:400}
+.ring{display:block;margin:6px auto 0}
+.ring text{fill:var(--tx);font-size:22px;font-weight:700;font-family:inherit}
+.sub{text-align:center;color:var(--mut);font-size:13px;margin-bottom:8px}
+.tabs{display:flex;gap:6px;margin:10px 0}
+.tabs button{flex:1;padding:9px 2px;border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:12px;font:inherit;font-size:12.5px}
+.tabs button.on{background:var(--a);color:var(--onA);border-color:var(--a);font-weight:700}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px}
+.q{font-size:16px;border-inline-start:3px solid var(--a);padding-inline-start:10px}
+.t{color:var(--mut);font-size:13px;margin:0 0 8px}
+.h{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.h input{width:22px;height:22px;accent-color:var(--a)}
+.h span{flex:1}.h b{color:var(--mut);font-weight:400;padding:0 6px}
+.dn{text-decoration:line-through;opacity:.55}
+.row{display:flex;gap:8px;margin-top:10px}
+input[type=text],textarea{width:100%;background:var(--bg);border:1px solid var(--bd);color:var(--tx);border-radius:10px;padding:10px;font:inherit}
+textarea{min-height:64px;margin-bottom:8px}
+.btn{background:var(--a);color:var(--onA);border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:700}
+.stars{display:flex;gap:6px;margin:6px 0 12px}
+.stars button{flex:1;padding:8px 0;border-radius:10px;border:1px solid var(--bd);background:transparent;color:var(--mut);font:inherit}
+.stars button.on{background:var(--gold);color:var(--onA);border-color:var(--gold)}
+.bars{display:flex;gap:6px;align-items:flex-end;height:90px}
+.bars div{flex:1;background:linear-gradient(#6ec1ff,#b9a7ff);border-radius:6px 6px 0 0;min-height:4px}
+.lab{display:flex;gap:6px;font-size:11px;color:var(--mut)}.lab div{flex:1;text-align:center}
+.nav{position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1px solid var(--ln);display:flex;max-width:560px;margin:auto;padding-bottom:env(safe-area-inset-bottom)}
+.nav button{flex:1;background:none;border:0;color:var(--mut);padding:12px 0;font:inherit;font-size:12px}
+.nav button.on{color:var(--gold);font-weight:700}
+.big{font-size:28px;color:var(--gold);font-weight:700}
+body{position:relative}
+#gear{position:absolute;top:8px;left:12px;background:none;border:0;color:var(--mut);font-size:22px}
+.ring circle:nth-of-type(1){stroke:var(--trk)}
+:root{--trk:var(--ln)}
+html[data-th=light]{--bg:#e6f4ff;--card:#fff;--tx:#10304f;--mut:#4f6f8f;--gold:#d98200;--trk:#cfe6f8;--bd:#a9d3f2;--ln:#d3e8f8;--onA:#fff}
+
+select,input[type=date]{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px;font:inherit;margin-bottom:8px}
+.fld{margin-bottom:8px}
+.poem{background:linear-gradient(135deg,#3b2f8f,#1d4f7a);color:#fff;border-radius:16px;padding:18px;margin-bottom:12px;text-align:center;white-space:pre-line;font-size:18px;line-height:2}
+.poem a{display:block;color:#e6c36a;font-size:13px;margin-top:4px}
+.poem small{display:block;color:#e6c36a;font-size:13px;margin-top:6px}
+.cnt{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sort{display:flex;gap:6px;margin-bottom:10px}
+.sort button{flex:1;padding:6px 2px;border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:10px;font:inherit;font-size:12px}
+.sort button.on{border-color:var(--gold);color:var(--gold)}
+.tk{padding:10px 0;border-bottom:1px solid var(--ln)}
+.meta{font-size:12px;color:var(--mut);margin-inline-start:32px}
+.late{color:#ff8a8a}
+.slogan{text-align:center;font-size:12.5px;color:var(--gold);margin:2px 0 0;padding:0 44px}
+.q{white-space:pre-line}
+.src{display:block;color:var(--gold);font-size:12.5px;margin:6px 0 12px;text-decoration:none}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal .wd{color:var(--mut);font-size:12px}
+.cal button{aspect-ratio:1;border:1px solid transparent;background:transparent;color:var(--tx);border-radius:10px;font:inherit;position:relative;padding:0}
+.cal .td{border-color:var(--gold)}
+.cal .sl{background:var(--a);color:var(--onA)}
+.cal .dot::after{content:"";position:absolute;bottom:4px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--gold)}
+.cal .sl.dot::after{background:var(--onA)}
+.remind{border:1px solid var(--gold)}
+
+:root{--bd:#3a3380;--ln:#2b2562;--onA:#0f0b24}
+body{background:
+radial-gradient(1.5px 1.5px at 20% 12%,#fff,transparent),radial-gradient(1px 1px at 70% 8%,#fffc,transparent),radial-gradient(2px 2px at 88% 30%,#ffe9a8,transparent),
+radial-gradient(1px 1px at 8% 45%,#fffc,transparent),radial-gradient(1.5px 1.5px at 45% 20%,#fff,transparent),radial-gradient(1px 1px at 60% 55%,#fffb,transparent),
+radial-gradient(1.5px 1.5px at 30% 70%,#ffe9a8,transparent),radial-gradient(1px 1px at 92% 75%,#fff,transparent),radial-gradient(1.5px 1.5px at 15% 90%,#fffc,transparent),
+radial-gradient(1px 1px at 50% 85%,#fff,transparent),radial-gradient(2px 2px at 78% 42%,#fff,transparent),radial-gradient(1px 1px at 38% 5%,#fffc,transparent),
+radial-gradient(1px 1px at 6% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 65% 68%,#fffc,transparent),
+radial-gradient(700px 500px at 90% 8%,#6a3fd055,transparent),radial-gradient(600px 500px at 5% 55%,#2a62d444,transparent),radial-gradient(600px 400px at 75% 95%,#c443a844,transparent),
+linear-gradient(#0b0820,#1a1248 55%,#0b0820);background-attachment:fixed}
+html[data-th=light] body{background:radial-gradient(280px 280px at 88% 3%,#fffbe0 0,#ffe98a99 35%,transparent 70%),radial-gradient(700px 300px at 0% 0%,#ffffffaa,transparent),linear-gradient(#6fc3ff,#b9e5ff 40%,#eef9ff 100%);background-attachment:fixed}
+html[data-th=light] .card{background:linear-gradient(150deg,#fffffff2,#e4f3ffe6);box-shadow:0 6px 18px #3b9bea40,inset 0 1px 0 #fff;border:1px solid #ffffffd0}
+html[data-th=light] .nav{background:#ffffffe6;box-shadow:0 -4px 16px #3b9bea30}
+html[data-th=light] .poem{background:linear-gradient(135deg,#2f8dff,#7ad0ff)}
+html[data-th=light] h1{text-shadow:0 1px 10px #fff9}
+</style>
+</head>
+<body>
+<h1>INFINITE</h1>
+<div class="slogan">♾️ و خداوند بی‌نهایت است و ما ذره‌ای از بی‌نهایت ♾️</div>
+<button id="gear" onclick="pg=6;render();scrollTo(0,0)">⚙</button>
+<div id="top"></div>
+<div id="app"></div>
+<div class="nav" id="nav"></div>
+<script>
+var SEC=[
+{n:"من بی‌نهایتم",c:"#b9a7ff",k:"#6a4bff",d:"خودشناسی و بیداری درونی",q:["امروز چند دقیقه فقط با خودت باش و گوش کن.","آنچه دنبالش می‌گردی، در خود توست.","هر حس، مهمانی است؛ با آن مهربان باش.","سکوت هم نوعی گفت‌وگوست.","امروز یک چیز را از خودت ببخش."],h:["۱۰ دقیقه سکوت","نوشتن یک حس"]},
+{n:"تو بی‌نهایتی",c:"#ff8fd0",k:"#d6358f",d:"رشد، استعداد و عبور از موانع",q:["محدودیت اغلب فقط یک عادت قدیمی است.","امروز یک قدم کوچک بردار؛ مسیر با رفتن ساخته می‌شود.","استعدادت با تمرین بیدار می‌شود.","شکست، تمرینِ قدم بعدی است.","امروز کاری کن که دیروز نمی‌توانستی."],h:["۲۰ دقیقه یادگیری","تمرین یک مهارت"]},
+{n:"ما بی‌نهایتیم",c:"#6ec1ff",k:"#1581e6",d:"زمان، هستی و زندگی مشترک",q:["زمان می‌گذرد؛ امروز را با کسی که دوستش داری پر کن.","لحظهٔ حاضر تنها سرمایهٔ مشترک ماست.","یک پیام مهربان، جهانی را روشن می‌کند.","با دیگران بودن هم هنر است.","امروز به کسی بگو که برایت مهم است."],h:["تماس با یک عزیز","یک کار خوب برای دیگری"]}
+];
+var Q=["امروز چه چیزی یاد گرفتم؟","به چه چیزی افتخار می‌کنم؟","کجا می‌توانستم بهتر عمل کنم؟","چه چیزی مرا خوشحال کرد؟","فردا چه چیزی را تغییر می‌دهم؟"];
+var PG=["امروز","کارها","تقویم","اهداف","خلوت","مسیر"];
+var S=null,cur=0,pg=0,today=ds(0);
+function ds(k){var d=new Date(Date.now()-k*864e5);return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+try{S=JSON.parse(localStorage.getItem("inf2"))}catch(e){}
+if(!S){S={habits:[],goals:[],days:{}};var n=1;SEC.forEach(function(s,i){s.h.forEach(function(t){S.habits.push({id:n++,t:t,s:i})})})}
+if(!S.tasks)S.tasks=[];
+if(!S.set)S.set={theme:"dark",fs:16,sec:0};
+S.tasks.forEach(function(g){if(g.pri==null){g.pri=1;g.desc="";g.s=0;g.cd=g.ok?g.d:null;g.due=null}});
+cur=S.set.sec||0;
+var DK=true;
+function applyTheme(){var t=S.set.theme,dk=t=="dark"||(t=="system"&&matchMedia("(prefers-color-scheme: dark)").matches);
+ DK=dk;document.documentElement.setAttribute("data-th",dk?"dark":"light");document.body.style.fontSize=S.set.fs+"px";
+ document.querySelector("meta[name=theme-color]").content=dk?"#0b0820":"#6fc3ff"}
+applyTheme();
+function save(){try{localStorage.setItem("inf2",JSON.stringify(S))}catch(e){}}
+function day(d){return S.days[d]||(S.days[d]={done:[],r:0,a:["","","","",""]})}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function pct(d){var D=S.days[d],tk=S.tasks.filter(function(g){return g.ok?g.cd==d:d==today}),tot=S.habits.length+tk.length;if(!tot)return 0;var c=0;if(D)S.habits.forEach(function(h){if(D.done.indexOf(h.id)>-1)c++});tk.forEach(function(g){if(g.ok)c++});return c/tot}
+function streak(){var k=pct(today)>0?0:1,c=0;while(k<400&&pct(ds(k))>0){c++;k++}return c}
+function addRow(box,ph,fn){var r=el("div","row"),i=el("input");i.type="text";i.placeholder=ph;var b=el("button","btn","افزودن");
+ b.onclick=function(){var v=i.value.trim();if(v){fn(v);save();render()}};r.appendChild(i);r.appendChild(b);box.appendChild(r)}
+function tabs(){var T=el("div","tabs");SEC.forEach(function(x,i){var b=el("button",i==cur?"on":"",x.n);b.onclick=function(){cur=i;render()};T.appendChild(b)});return T}
+var POEM=[
+[{p:"ما ز بالاییم و بالا می‌رویم\nما ز دریاییم و دریا می‌رویم",a:"مولانا",u:"https://ganjoor.net/?p=4298"},
+ {p:"بشنو این نی چون شکایت می‌کند\nاز جدایی‌ها حکایت می‌کند",a:"مولانا",u:"https://ganjoor.net/?p=7893"}],
+[{p:"سالها رفتند در شیب و فراز\nصرف شد در راهشان عمری دراز",a:"عطار",u:"https://ganjoor.net/t6e?p=12051"},
+ {p:"زان همه مرغ اندکی آنجا رسید\nاز هزاران کس یکی آنجا رسید",a:"عطار",u:"https://ganjoor.net/t6e?p=12051"}],
+[{p:"از جملهٔ رفتگانِ این راهِ دراز\nبازآمده‌ای کو که به ما گوید راز؟",a:"منسوب به خیام",u:"https://ganjoor.net/?p=50301"},
+ {p:"ای بس که نباشیم و جهان خواهد بود\nنی نام ز ما و نی نشان خواهد بود",a:"منسوب به خیام",u:"https://ganjoor.net/khayyam/robaee/sh64"}]];
+var tf=false,eid=null,sortBy="pri";
+function taskPage(A){
+ A.appendChild(tabs());
+ var list=S.tasks.filter(function(g){return g.s==cur}),dn=list.filter(function(g){return g.ok}).length;
+ var ch=el("div","cnt");ch.appendChild(el("div","big",dn+" از "+list.length));
+ var nb=el("button","btn","＋ کار جدید");nb.onclick=function(){tf=true;eid=null;render()};ch.appendChild(nb);A.appendChild(ch);
+ if(tf){
+  var g0=eid?S.tasks.filter(function(z){return z.id==eid})[0]:null,f=el("div","card");
+  var ti=el("input");ti.type="text";ti.placeholder="عنوان کار";ti.value=g0?g0.t:"";ti.style.marginBottom="8px";
+  var de=el("textarea");de.placeholder="توضیحات (اختیاری)";de.value=g0?g0.desc:"";
+  var pr=el("select");[["کم",0],["متوسط",1],["زیاد",2]].forEach(function(o){var op=el("option","",o[0]);op.value=o[1];pr.appendChild(op)});pr.value=g0?g0.pri:1;
+  var du=el("input");du.type="date";du.value=g0&&g0.due?g0.due:"";
+  f.appendChild(ti);f.appendChild(de);f.appendChild(el("div","t","اولویت"));f.appendChild(pr);f.appendChild(el("div","t","سررسید (اختیاری)"));f.appendChild(du);
+  var rw=el("div","row"),sv=el("button","btn","ذخیره"),cn=el("button","btn","انصراف");cn.style.background="transparent";cn.style.color="var(--mut)";
+  sv.onclick=function(){var v=ti.value.trim();if(!v)return;
+   if(g0){g0.t=v;g0.desc=de.value;g0.pri=+pr.value;g0.due=du.value||null}
+   else S.tasks.push({id:Date.now(),t:v,desc:de.value,s:cur,pri:+pr.value,due:du.value||null,ok:false,cd:null});
+   tf=false;eid=null;save();render()};
+  cn.onclick=function(){tf=false;eid=null;render()};
+  rw.appendChild(sv);rw.appendChild(cn);f.appendChild(rw);A.appendChild(f);
+ }
+ if(list.length&&dn==list.length){var P=POEM[cur],po=P[(Math.floor(Date.now()/864e5)+list.length)%P.length],pc=el("div","poem",po.p);
+  if(po.a)pc.appendChild(el("small","",po.a));
+  var lk=el("a","","منبع: گنجور");lk.href=po.u;lk.target="_blank";lk.rel="noopener";pc.appendChild(lk);A.appendChild(pc)}
+ var sb=el("div","sort");[["pri","اولویت"],["due","سررسید"],["id","ترتیب ثبت"]].forEach(function(o){var b=el("button",sortBy==o[0]?"on":"",o[1]);b.onclick=function(){sortBy=o[0];render()};sb.appendChild(b)});A.appendChild(sb);
+ list.sort(function(a,b){if(a.ok!=b.ok)return a.ok?1:-1;
+  if(sortBy=="pri")return b.pri-a.pri||a.id-b.id;
+  if(sortBy=="due")return (a.due||"9")<(b.due||"9")?-1:(a.due||"9")>(b.due||"9")?1:a.id-b.id;
+  return a.id-b.id});
+ var c=el("div","card");
+ if(!list.length)c.appendChild(el("div","sub","هنوز کاری در این بخش نیست. با «کار جدید» شروع کن."));
+ list.forEach(function(g){
+  var w=el("div","tk"),r=el("div","h");r.style.border="0";r.style.padding="0";
+  var i=el("input");i.type="checkbox";i.checked=!!g.ok;i.onchange=function(){g.ok=i.checked;g.cd=i.checked?today:null;save();render()};
+  var ed=el("b","","✎");ed.onclick=function(){tf=true;eid=g.id;render();scrollTo(0,0)};
+  var x=el("b","","✕");x.onclick=function(){if(confirm("این کار حذف شود؟")){S.tasks=S.tasks.filter(function(z){return z!=g});save();render()}};
+  r.appendChild(i);r.appendChild(el("span",g.ok?"dn":"",g.t));r.appendChild(ed);r.appendChild(x);w.appendChild(r);
+  var m=["اولویت کم","اولویت متوسط","اولویت زیاد"][g.pri]+(g.due?" · سررسید "+g.due:"");
+  var me=el("div","meta"+(g.due&&g.due<today&&!g.ok?" late":""),m);w.appendChild(me);
+  if(g.desc)w.appendChild(el("div","meta",g.desc));
+  c.appendChild(w)});
+ A.appendChild(c);
+}
+var APPV="1.0.0";
+function settingsPage(A){
+ var c=el("div","card");c.appendChild(el("p","t","ظاهر"));
+ var st=el("div","stars");[["dark","تیره"],["light","روشن"],["system","خودکار"]].forEach(function(o){var b=el("button",S.set.theme==o[0]?"on":"",o[1]);b.onclick=function(){S.set.theme=o[0];save();applyTheme();render()};st.appendChild(b)});c.appendChild(st);
+ c.appendChild(el("p","t","اندازهٔ نوشته"));
+ var rg=el("input");rg.type="range";rg.min=13;rg.max=22;rg.value=S.set.fs;rg.style.width="100%";rg.oninput=function(){S.set.fs=+rg.value;save();applyTheme()};c.appendChild(rg);
+ c.appendChild(el("p","t","بخش پیش‌فرض هنگام باز شدن"));
+ var se=el("select");SEC.forEach(function(x,i){var op=el("option","",x.n);op.value=i;se.appendChild(op)});se.value=S.set.sec;se.onchange=function(){S.set.sec=+se.value;save()};c.appendChild(se);
+ c.appendChild(el("div","sub","اعلان واقعی (حتی وقتی اپ بسته است) فقط در نسخهٔ نصب‌شونده اندروید (APK) ممکن است و در مرحلهٔ ساخت APK اضافه می‌شود. تا آن موقع، هنگام باز کردن اپ، کارهای سررسیدشده را در صفحهٔ «امروز» می‌بینی."));
+ c.appendChild(el("div","sub","INFINITE — نسخهٔ "+APPV));
+ A.appendChild(c);
+}
+var cm=null,csel=null;
+var JF=new Intl.DateTimeFormat("fa-IR-u-ca-persian-nu-latn",{year:"numeric",month:"numeric",day:"numeric"});
+function jp(t){var o={};JF.formatToParts(new Date(t)).forEach(function(x){o[x.type]=parseInt(x.value,10)});return o}
+function isoT(t){var d=new Date(t);return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function mStart(t){return t-(jp(t).day-1)*864e5}
+function calPage(A){
+ var n=new Date(),tn=new Date(n.getFullYear(),n.getMonth(),n.getDate(),12).getTime();
+ if(!cm)cm=mStart(tn);if(!csel)csel=today;
+ var mm=jp(cm).month,len=0;while(jp(cm+len*864e5).month==mm)len++;
+ var hd=el("div","cnt"),nx=el("button","btn","›"),pv=el("button","btn","‹");
+ pv.onclick=function(){cm=mStart(cm-864e5);render()};nx.onclick=function(){cm=cm+len*864e5;render()};
+ var tt=el("div","big",new Intl.DateTimeFormat("fa-IR-u-ca-persian",{month:"long",year:"numeric"}).format(new Date(cm)));tt.style.fontSize="20px";
+ hd.appendChild(pv);hd.appendChild(tt);hd.appendChild(nx);A.appendChild(hd);
+ var c=el("div","card"),g=el("div","cal");
+ ["ش","ی","د","س","چ","پ","ج"].forEach(function(w){g.appendChild(el("div","wd",w))});
+ for(var b=0;b<(new Date(cm).getDay()+1)%7;b++)g.appendChild(el("div"));
+ for(var i=0;i<len;i++)(function(i){var k=isoT(cm+i*864e5),has=S.tasks.some(function(z){return z.due==k}),
+  bt=el("button",(k==today?"td ":"")+(k==csel?"sl ":"")+(has?"dot":""),(i+1).toLocaleString("fa-IR"));
+  bt.onclick=function(){csel=k;render()};g.appendChild(bt)})(i);
+ c.appendChild(g);A.appendChild(c);
+ var pr=csel.split("-"),dc=el("div","card");
+ dc.appendChild(el("p","t",new Intl.DateTimeFormat("fa-IR-u-ca-persian",{weekday:"long",day:"numeric",month:"long"}).format(new Date(+pr[0],+pr[1]-1,+pr[2],12))));
+ var ts=S.tasks.filter(function(z){return z.due==csel});
+ if(!ts.length)dc.appendChild(el("div","sub","کاری برای این روز ثبت نشده."));
+ ts.forEach(function(z){var r=el("div","h"),ip=el("input");ip.type="checkbox";ip.checked=!!z.ok;
+  ip.onchange=function(){z.ok=ip.checked;z.cd=ip.checked?today:null;save();render()};
+  r.appendChild(ip);r.appendChild(el("span",z.ok?"dn":"",z.t));dc.appendChild(r)});
+ dc.appendChild(el("p","t","بخش کار جدید:"));dc.appendChild(tabs());
+ addRow(dc,"کار برای این روز...",function(v){S.tasks.push({id:Date.now(),t:v,desc:"",s:cur,pri:1,due:csel,ok:false,cd:null})});
+ A.appendChild(dc);
+}
+function render(){
+ var s=SEC[cur],D=day(today),A=document.getElementById("app"),P=pct(today),top=document.getElementById("top");
+ document.documentElement.style.setProperty("--a",DK?s.c:s.k);
+ var C=276.46,off=C*(1-P);
+ top.innerHTML='<svg class="ring" width="130" height="130" viewBox="0 0 110 110"><defs><linearGradient id="g"><stop offset="0" stop-color="#e6c36a"/><stop offset="1" stop-color="#6ec1ff"/></linearGradient></defs><circle cx="55" cy="55" r="44" fill="none" stroke="#2b2562" stroke-width="7"/><circle cx="55" cy="55" r="44" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-dasharray="'+C+'" stroke-dashoffset="'+off+'" transform="rotate(-90 55 55)"/><text x="55" y="63" text-anchor="middle">'+Math.round(P*100)+'٪</text></svg><div class="sub">پیشرفت امروز</div>';
+ var N=document.getElementById("nav");N.innerHTML="";
+ PG.forEach(function(x,i){var b=el("button",i==pg?"on":"",x);b.onclick=function(){pg=i;render();scrollTo(0,0)};N.appendChild(b)});
+ A.innerHTML="";
+ if(pg==0){
+  var ov=S.tasks.filter(function(g){return !g.ok&&g.due&&g.due<today}).length,dt=S.tasks.filter(function(g){return !g.ok&&g.due==today}).length;
+  if(ov||dt){var rm=el("div","card remind");rm.appendChild(el("div","",(dt?dt+" کار امروز سررسید دارد. ":"")+(ov?ov+" کار عقب‌افتاده داری.":"")));
+   var rb=el("button","btn","دیدن کارها");rb.style.marginTop="8px";rb.onclick=function(){pg=1;render()};rm.appendChild(rb);A.appendChild(rm)}
+  A.appendChild(tabs());
+  var dn=Math.floor(Date.now()/864e5),c1=el("div","card");
+  c1.appendChild(el("p","t",s.d));
+  var pv=POEM[cur][dn%POEM[cur].length];c1.appendChild(el("div","q",pv.p));
+  var pl=el("a","src",pv.a+" (منبع: گنجور)");pl.href=pv.u;pl.target="_blank";pl.rel="noopener";c1.appendChild(pl);
+  c1.appendChild(el("div","t",s.q[(dn+cur)%s.q.length]));A.appendChild(c1);
+  var c2=el("div","card");c2.appendChild(el("p","t","عادت‌های روزانه"));
+  S.habits.filter(function(h){return h.s==cur}).forEach(function(h){
+   var r=el("div","h"),i=el("input");i.type="checkbox";i.checked=D.done.indexOf(h.id)>-1;
+   i.onchange=function(){var k=D.done.indexOf(h.id);if(k>-1)D.done.splice(k,1);else D.done.push(h.id);save();render()};
+   var x=el("b","","✕");x.onclick=function(){if(confirm("این مورد حذف شود؟")){S.habits=S.habits.filter(function(z){return z!=h});save();render()}};
+   r.appendChild(i);r.appendChild(el("span",i.checked?"dn":"",h.t));r.appendChild(x);c2.appendChild(r)});
+  addRow(c2,"عادت روزانهٔ جدید...",function(v){S.habits.push({id:Date.now(),t:v,s:cur})});
+  A.appendChild(c2);
+ }else if(pg==3){
+  A.appendChild(tabs());
+  var c3=el("div","card");c3.appendChild(el("p","t","اهداف من در «"+s.n+"»"));
+  var any=false;
+  S.goals.forEach(function(g){if(g.s!=cur)return;any=true;
+   var r=el("div","h"),i=el("input");i.type="checkbox";i.checked=!!g.ok;
+   i.onchange=function(){g.ok=i.checked;save();render()};
+   var x=el("b","","✕");x.onclick=function(){if(confirm("این هدف حذف شود؟")){S.goals=S.goals.filter(function(z){return z!=g});save();render()}};
+   r.appendChild(i);r.appendChild(el("span",g.ok?"dn":"",g.t));r.appendChild(x);c3.appendChild(r)});
+  if(!any)c3.appendChild(el("div","sub","هنوز هدفی ننوشته‌ای. اولین هدفت را بنویس."));
+  addRow(c3,"هدف جدید...",function(v){S.goals.push({id:Date.now(),t:v,s:cur,ok:false})});
+  A.appendChild(c3);
+ }else if(pg==4){
+  var c4=el("div","card");c4.appendChild(el("p","t","خلوت پایان روز"));
+  c4.appendChild(el("div","","امروز چقدر رشد کردم؟"));
+  var st=el("div","stars");
+  for(var k=1;k<=5;k++)(function(k){var b=el("button",D.r==k?"on":"",String(k));b.onclick=function(){D.r=k;save();render()};st.appendChild(b)})(k);
+  c4.appendChild(st);
+  Q.forEach(function(q,i){c4.appendChild(el("div","t",q));var ta=el("textarea");ta.value=D.a[i]||"";ta.oninput=function(){D.a[i]=ta.value;save()};c4.appendChild(ta)});
+  A.appendChild(c4);
+ }else if(pg==5){
+  var c5=el("div","card");c5.appendChild(el("p","t","۷ روز اخیر"));
+  var bw=el("div","bars"),lb=el("div","lab");
+  for(var j=6;j>=0;j--){var d=ds(j),bar=el("div");bar.style.height=Math.max(4,pct(d)*100)+"%";bw.appendChild(bar);lb.appendChild(el("div","",String(Math.round(pct(d)*100))))}
+  c5.appendChild(bw);c5.appendChild(lb);A.appendChild(c5);
+  var kd=0,sm=0,sc=0;for(var z=0;z<7;z++){var q=S.days[ds(z)];if(q&&q.r){sm+=q.r;sc++}}
+  Object.keys(S.days).forEach(function(d){var q=S.days[d];if(q.r)kd++});
+  var c6=el("div","card");c6.appendChild(el("div","big",String(streak())));c6.appendChild(el("div","t","روز پیاپی فعالیت"));
+  c6.appendChild(el("div","big",sc?(sm/sc).toFixed(1):"-"));c6.appendChild(el("div","t","میانگین رشد این هفته (از ۵)"));
+  c6.appendChild(el("div","big",String(kd)));c6.appendChild(el("div","t","شب خلوت ثبت‌شده"));
+  A.appendChild(c6);
+ }else if(pg==1){taskPage(A)}else if(pg==2){calPage(A)}else{settingsPage(A)}
+}
+render();
+if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+</script>
+</body>
+</html>
